@@ -5,10 +5,10 @@ class Solution{
         while(slow < fast) {
             int sum = numbers[slow]+numbers[fast];
 
-            if(sum == target)
+            if (sum == target)
                 return new int[]{slow + 1, fast + 1};
 
-            else if(sum < target)
+            else if (sum < target)
                 slow++;
 
             else
