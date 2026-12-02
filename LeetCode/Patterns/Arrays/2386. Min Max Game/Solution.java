@@ -1,4 +1,4 @@
-class Solution {
+class Solution{
     public int minMaxGame(int[] nums) {
         //just follow algo,in new array if even index(0,2.. then take first pair 0,1 from nums else for odd(1,3...) take next pair like 2,3 )
         while (nums.length>1){
