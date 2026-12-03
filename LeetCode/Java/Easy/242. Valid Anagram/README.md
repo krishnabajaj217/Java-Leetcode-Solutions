@@ -9,7 +9,7 @@ Hash Table, String, Sorting
 
 ### 🚀 Performance
 - **Runtime:** 6 ms
-- **Memory:** 44.1 MB
+- **Memory:** 43.7 MB
 
 ---
 
