@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 22 / 238 (9.2%)
+- **Completed:** 23 / 238 (9.7%)
 
 ---
 
@@ -76,7 +76,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Missing Number](./Java/Easy/268. Missing Number/)
 - [ ] Find Integer Added to Array
 - [ ] Minimum Operations to Make Array Zero
-- [ ] Concatenation of Array
+- [x] [Concatenation of Array](./Java/Easy/2058. Concatenation of Array/)
 
 ### 📂 MODULE  3.3: INPLACE ARRAY MODIFICATION
 - [x] [Move Zeroes](./Java/Easy/283. Move Zeroes/)
