@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 23 / 238 (9.7%)
+- **Completed:** 24 / 238 (10.1%)
 
 ---
 
@@ -166,7 +166,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Score of a String
 - [x] [Reverse String](./Java/Easy/344. Reverse String/)
 - [ ] Truncate Sentence
-- [ ] To Lower Case
+- [x] [To Lower Case](./Java/Easy/To Lower Case/)
 - [ ] Remove Trailing Zeros
 - [ ] Senior Citizens Count
 - [ ] Number of Segments in a String
