@@ -3,13 +3,9 @@ class Solution {
         int min=prices[0];
         int profit=0;
         for(int i=1;i<prices.length;i++){
-            if(prices[i]<min){
-                min=prices[i];
-            }
-            int cprofit=prices[i]-min;
-            if(cprofit>profit){
-                profit=cprofit;
-            }
+            int cur_profit=prices[i]-min;
+            profit=Math.max(cur_profit,profit);
+            min=Math.min(min,prices[i]);
         }
         return profit;
     }
