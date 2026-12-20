@@ -8,7 +8,6 @@ class Solution {
 
             for(int j = i; j < s.length(); j++) {
                 char c = s.charAt(j);
-
                 if(set.contains(c)) {
                     break;
                 }
