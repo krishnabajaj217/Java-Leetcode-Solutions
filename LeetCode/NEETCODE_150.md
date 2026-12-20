@@ -36,7 +36,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Sliding Window Maximum](./Java/Hard/239. Sliding Window Maximum/)
 
 ### 📂 Stack
-- [x] [Valid Parentheses](./Java/Easy/Valid Parentheses/)
+- [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
 - [ ] Min Stack
 - [ ] Evaluate Reverse Polish Notation
 - [ ] Generate Parentheses
