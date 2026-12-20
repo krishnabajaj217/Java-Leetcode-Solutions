@@ -295,7 +295,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Basic Calculator
 - [ ] Basic Calculator II
 - [ ] Backspace String Compare
-- [x] [Baseball Game](./Java/Easy/Baseball Game/)
+- [x] [Baseball Game](./Java/Easy/682. Baseball Game/)
 - [ ] Longest Valid Parentheses
 - [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
 - [ ] Decode String
