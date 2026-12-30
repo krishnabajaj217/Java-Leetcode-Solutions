@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 18 / 150 (12.0%)
+- **Completed:** 19 / 150 (12.7%)
 
 ---
 
@@ -170,7 +170,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 
 ### 📂 Bit Manipulation
 - [x] [Single Number](./Java/Easy/Single Number/)
-- [ ] Number of 1 Bits
+- [x] [Number of 1 Bits](./Java/Easy/Number of 1 Bits/)
 - [ ] Counting Bits
 - [ ] Reverse Bits
 - [x] [Missing Number](./Java/Easy/268. Missing Number/)
